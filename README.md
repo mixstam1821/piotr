@@ -1,12 +1,16 @@
 # Piotr: a small and lightweight code editor in Rust
 
 <p align="center">
-  <img src="assets/logo.png" alt="Piotr logo" width="150">
-  <img src="assets/piotr1.png" alt="Piotr editor" width="300">
-  <img src="assets/piotr2.png" alt="Piotr split view" width="300">
+<img src="assets/logo.png" alt="Piotr logo" width="200">
 </p>
 
 One native program with an editor, a file panel and a terminal. Runs on Linux, Windows and macOS.
+
+<p align="center">
+  <img src="assets/piotr1.png" alt="Piotr editor" >
+  <img src="assets/piotr2.png" alt="Piotr split view" >
+</p>
+
 
 ## Features
 
